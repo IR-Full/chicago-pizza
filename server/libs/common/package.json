@@ -32,6 +32,6 @@
     "@nestjs/throttler": "^6.7.0"
   },
   "devDependencies": {
-    "@types/passport-jwt": "^4.0.1"
+    "@types/passport-jwt": "^4.0.2"
   }
 }
